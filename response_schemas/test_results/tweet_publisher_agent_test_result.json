@@ -1,0 +1,26 @@
+{
+  "agent_name": "Tweet Publisher Agent",
+  "agent_id": "6983086e9c479543b31bb1df",
+  "test_message": "Post this tweet: 'Just discovered an amazing new feature in React 19 - Server Actions make data mutations so much cleaner! #React19 #WebDev'",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-04T08:52:45.027931",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "posted": false,
+      "post_ids": [],
+      "post_urls": [],
+      "tweet_count": 1,
+      "is_thread": false,
+      "posted_at": null,
+      "confirmation_message": "Tweet could not be posted due to a missing connected Twitter account."
+    },
+    "metadata": {
+      "agent_name": "Tweet Publisher Agent",
+      "timestamp": "2024-06-10T16:17:28Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"posted\": false,\n    \"post_ids\": [],\n    \"post_urls\": [],\n    \"tweet_count\": 1,\n    \"is_thread\": false,\n    \"posted_at\": null,\n    \"confirmation_message\": \"Tweet could not be posted due to a missing connected Twitter account.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Tweet Publisher Agent\",\n    \"timestamp\": \"2024-06-10T16:17:28Z\"\n  }\n}"
+}

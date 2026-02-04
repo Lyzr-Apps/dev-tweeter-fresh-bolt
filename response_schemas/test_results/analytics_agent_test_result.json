@@ -1,0 +1,37 @@
+{
+  "agent_name": "Analytics Agent",
+  "agent_id": "698308893bc28fa8d904ac09",
+  "test_message": "Show me analytics for my recent tweets and provide insights on what content performs best",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-02-04T08:52:51.243878",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "total_tweets_analyzed": 0,
+      "engagement_summary": {
+        "total_likes": 0,
+        "total_retweets": 0,
+        "total_replies": 0,
+        "average_engagement_rate": 0
+      },
+      "top_performing_tweets": [],
+      "best_posting_times": [],
+      "content_insights": [
+        "Unable to fetch recent tweets: No connected Twitter account detected."
+      ],
+      "hashtag_performance": [],
+      "recommendations": [
+        "Please connect your Twitter account to enable analytics.",
+        "Once connected, I can analyze your recent tweets for detailed performance insights."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Analytics Agent",
+      "timestamp": "2024-06-12T15:47:26Z",
+      "analysis_period": "last 7 days"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"total_tweets_analyzed\": 0,\n    \"engagement_summary\": {\n      \"total_likes\": 0,\n      \"total_retweets\": 0,\n      \"total_replies\": 0,\n      \"average_engagement_rate\": 0\n    },\n    \"top_performing_tweets\": [],\n    \"best_posting_times\": [],\n    \"content_insights\": [\n      \"Unable to fetch recent tweets: No connected Twitter account detected.\"\n    ],\n    \"hashtag_performance\": [],\n    \"recommendations\": [\n      \"Please connect your Twitter account to enable analytics.\",\n      \"Once connected, I can analyze your recent tweets for detailed performance insights.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Analytics Agent\",\n    \"timestamp\": \"2024-06-12T15:47:26Z\",\n    \"analysis_period\": \"last 7 days\"\n  }\n}"
+}

@@ -1,0 +1,42 @@
+{
+  "current_step": "agent_creator",
+  "status": "complete",
+  "workflow_name": "DevTweet AI",
+  "workflow_type": "multi_independent",
+  "total_agents": 3,
+  "agents": [
+    {
+      "agent_id": "698308476677a9c33281ff29",
+      "name": "Content Generator Agent",
+      "type": "Independent",
+      "status": "created",
+      "response_schema": "response_schemas/content_generator_agent_response.json",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "agent_id": "6983086e9c479543b31bb1df",
+      "name": "Tweet Publisher Agent",
+      "type": "Independent",
+      "status": "created",
+      "response_schema": "response_schemas/tweet_publisher_agent_response.json",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "agent_id": "698308893bc28fa8d904ac09",
+      "name": "Analytics Agent",
+      "type": "Independent",
+      "status": "created",
+      "response_schema": "response_schemas/analytics_agent_response.json",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    }
+  ],
+  "test_results": {
+    "passed": 0,
+    "failed": 0
+  },
+  "created_at": "2026-02-04T00:00:00Z",
+  "last_updated": "2026-02-04T00:00:00Z"
+}

@@ -1,0 +1,62 @@
+{
+  "agent_name": "Tweet Publisher Agent",
+  "agent_id": "6983086e9c479543b31bb1df",
+  "agent_purpose": "assistant",
+  "description": "Posts tweets to Twitter and returns post IDs, URLs, and confirmation details",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "posted": "boolean",
+      "post_ids": [
+        "any"
+      ],
+      "post_urls": [
+        "any"
+      ],
+      "tweet_count": "number",
+      "is_thread": "boolean",
+      "posted_at": "null",
+      "confirmation_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "posted": false,
+      "post_ids": [],
+      "post_urls": [],
+      "tweet_count": 1,
+      "is_thread": false,
+      "posted_at": null,
+      "confirmation_message": "Tweet could not be posted due to a missing connected Twitter account."
+    },
+    "metadata": {
+      "agent_name": "Tweet Publisher Agent",
+      "timestamp": "2024-06-10T16:17:28Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T08:52:45.030253",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "posted": false,
+      "post_ids": [],
+      "post_urls": [],
+      "tweet_count": 1,
+      "is_thread": false,
+      "posted_at": null,
+      "confirmation_message": "Tweet could not be posted due to a missing connected Twitter account."
+    },
+    "metadata": {
+      "agent_name": "Tweet Publisher Agent",
+      "timestamp": "2024-06-10T16:17:28Z"
+    }
+  },
+  "test_passed": true
+}

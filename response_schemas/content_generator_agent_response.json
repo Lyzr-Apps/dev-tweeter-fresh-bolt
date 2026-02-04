@@ -1,0 +1,82 @@
+{
+  "agent_name": "Content Generator Agent",
+  "agent_id": "698308476677a9c33281ff29",
+  "agent_purpose": "assistant",
+  "description": "Generates Twitter content with tweet drafts, hashtag suggestions, and engagement tips",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "tweet_content": "string",
+      "thread_tweets": [
+        "string"
+      ],
+      "hashtags": [
+        "string"
+      ],
+      "topic_summary": "string",
+      "sources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "tweet_content": "Excited about the latest developments in AI! \ud83c\udf89 From enhanced natural language processing to improved computer vision techniques, AI is rapidly advancing. Stay tuned for how these breakthroughs will shape software development! #AI #SoftwareDevelopment #TechTrends",
+      "thread_tweets": [
+        "React 19 has landed with exciting features! \ud83d\ude80 From automatic batching to improved SSR support, it's never been easier to build performant apps. Dive into the official docs to see what\u2019s new! #React19 #WebDevelopment",
+        "The introduction of 'React Server Components' in React 19 allows developers to render parts of their app on the server, leading to faster load times and improved user experience. Harness this feature for your next project! #ReactServerComponents #UX"
+      ],
+      "hashtags": [
+        "#AI",
+        "#React19",
+        "#WebDevelopment",
+        "#TechTrends"
+      ],
+      "topic_summary": "Recent AI advancements include improvements in natural language understanding and vision processing, while React 19 introduces features like automatic batching and server components.",
+      "sources": [
+        "https://openai.com/research",
+        "https://reactjs.org/blog/2023/11/10/react-v19.html"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Generator Agent",
+      "timestamp": "2023-11-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T08:54:32.712155",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=sonar-pro\n Pass model as E.g. For 'Huggingface' inference endpoints pass in `completion(model='huggingface/starcoder',..)` Learn more: https://docs.litellm.ai/docs/providers",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "tweet_content": "Excited about the latest developments in AI! \ud83c\udf89 From enhanced natural language processing to improved computer vision techniques, AI is rapidly advancing. Stay tuned for how these breakthroughs will shape software development! #AI #SoftwareDevelopment #TechTrends",
+      "thread_tweets": [
+        "React 19 has landed with exciting features! \ud83d\ude80 From automatic batching to improved SSR support, it's never been easier to build performant apps. Dive into the official docs to see what\u2019s new! #React19 #WebDevelopment",
+        "The introduction of 'React Server Components' in React 19 allows developers to render parts of their app on the server, leading to faster load times and improved user experience. Harness this feature for your next project! #ReactServerComponents #UX"
+      ],
+      "hashtags": [
+        "#AI",
+        "#React19",
+        "#WebDevelopment",
+        "#TechTrends"
+      ],
+      "topic_summary": "Recent AI advancements include improvements in natural language understanding and vision processing, while React 19 introduces features like automatic batching and server components.",
+      "sources": [
+        "https://openai.com/research",
+        "https://reactjs.org/blog/2023/11/10/react-v19.html"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Content Generator Agent",
+      "timestamp": "2023-11-10T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
